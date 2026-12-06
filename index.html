@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ORT × LF_G1 — Character Consistency Sheet</title>
+<style>
+  :root {
+    --bg: #f8f9fa; --card: #ffffff; --text: #1f2328; --muted: #59636e;
+    --border: #d0d7de; --accent: #1b365d; --pill: #eef2f6; --bar: #2f3b4c;
+  }
+  [data-theme="sepia"] {
+    --bg: #f4efe6; --card: #fbf8f1; --text: #2c241b; --muted: #6e5f4f;
+    --border: #d9cebc; --accent: #6c4a24; --pill: #ece4d5; --bar: #5c4328;
+  }
+  [data-theme="dark"] {
+    --bg: #0f1419; --card: #171e26; --text: #e6edf3; --muted: #8b949e;
+    --border: #2b3440; --accent: #6cb4ff; --pill: #212a34; --bar: #58a6ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  header { position: sticky; top: 0; z-index: 20; background: var(--card); border-bottom: 1px solid var(--border); padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  header h1 { margin: 0; font-size: 1.15rem; }
+  header .sub { font-size: 0.85rem; color: var(--muted); }
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  button { cursor: pointer; border: 1px solid var(--border); background: var(--pill); color: var(--text); border-radius: 8px; padding: 6px 12px; font-size: 0.85rem; font-weight: 600; }
+  button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  main { max-width: 1280px; margin: 0 auto; padding: 24px 18px 64px; }
+  .section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 24px; }
+  .section h2 { margin: 0 0 10px; font-size: 1.15rem; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .style-grid { display: grid; grid-template-columns: 320px 1fr; gap: 18px; align-items: start; }
+  @media (max-width: 780px) { .style-grid { grid-template-columns: 1fr; } }
+  .sheet-img { width: 100%; border-radius: 10px; border: 1px solid var(--border); background: #fff; cursor: zoom-in; display: block; }
+  .prompt-box { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.8rem; background: var(--pill); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; white-space: pre-wrap; max-height: 150px; overflow-y: auto; margin-top: 8px; }
+  .bars { display: flex; align-items: flex-end; gap: 10px; height: 190px; padding: 16px 10px 8px; overflow-x: auto; border-top: 1px dashed var(--border); margin-top: 14px; }
+  .bar-col { flex: 1; min-width: 72px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .bar-fill { width: 34px; background: var(--bar); border-radius: 6px 6px 0 0; transition: opacity .2s; }
+  .bar-cm { font-size: 0.75rem; font-weight: 700; }
+  .bar-name { font-size: 0.75rem; color: var(--muted); text-align: center; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 18px; }
+  @media (max-width: 520px) { .cards { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .card-head h3 { margin: 0; font-size: 1.05rem; }
+  .badge { background: var(--pill); border: 1px solid var(--border); border-radius: 999px; padding: 2px 9px; font-size: 0.76rem; font-weight: 600; color: var(--muted); }
+  .meta { font-size: 0.88rem; color: var(--muted); }
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: none; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
+  .modal.open { display: flex; }
+  .modal img { max-width: 95vw; max-height: 92vh; border-radius: 10px; background: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>ORT × LF_G1 — Character Consistency Sheet</h1>
+    <div class="sub">Monochrome Editorial Ink &amp; Soft Cool-Gray Wash · 10-Cast Bible · Publishable US CCLS Series</div>
+  </div>
+  <div class="controls">
+    <button data-theme-btn="light" class="active">Paper</button>
+    <button data-theme-btn="sepia">Sepia</button>
+    <button data-theme-btn="dark">Dark</button>
+  </div>
+</header>
+<main>
+  <section class="section">
+    <h2>
+      <span>01. Locked Illustration Style Reference</span>
+      <button id="copyStyleBtn">Copy Style Lock Token</button>
+    </h2>
+    <div class="style-grid">
+      <img src="style_reference.jpg" alt="Style Reference" class="sheet-img" data-lightbox="style_reference.jpg" />
+      <div>
+        <div class="meta"><strong>Style Rule:</strong> Clean contemporary black-and-white editorial ink &amp; pencil illustration with soft cool-gray wash shading on pure white (#FFFFFF) background. Zero color, zero 3D render, zero anime, zero text/watermark.</div>
+        <div class="prompt-box" id="styleTokenBox"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>
+      <span>02. Full 10-Cast Height Comparison Lineup (179cm → 32cm)</span>
+      <button id="copyLineupBtn">Copy Lineup Prompt</button>
+    </h2>
+    <img src="height_sheets/cast_lineup_all_10.png" alt="10-Cast Height Lineup" class="sheet-img" data-lightbox="height_sheets/cast_lineup_all_10.png" />
+    <div class="bars" id="heightBars"></div>
+    <div class="prompt-box" id="lineupPromptBox"></div>
+  </section>
+
+  <section class="section">
+    <h2>
+      <span>03. Individual 16:9 Character Turnaround Sheets (10 Cast)</span>
+      <div class="controls" id="groupFilters">
+        <button data-group="all" class="active">All (10)</button>
+        <button data-group="family">Family (7)</button>
+        <button data-group="friends">Friends (2)</button>
+        <button data-group="school">School (1)</button>
+      </div>
+    </h2>
+    <div class="cards" id="charCards"></div>
+  </section>
+</main>
+
+<div class="modal" id="lightbox"><img id="lightboxImg" src="" alt="Preview" /></div>
+
+<script src="characters_data.js"></script>
+<script>
+const bible = window.CHARACTER_BIBLE;
+document.getElementById("styleTokenBox").textContent = bible.style_core;
+document.getElementById("lineupPromptBox").textContent = bible.heightSheets[0].prompt;
+
+function copyText(txt, btn) {
+  navigator.clipboard.writeText(txt).then(() => {
+    const old = btn.textContent;
+    btn.textContent = "Copied!";
+    setTimeout(() => btn.textContent = old, 1400);
+  });
+}
+document.getElementById("copyStyleBtn").onclick = (e) => copyText(bible.style_core, e.target);
+document.getElementById("copyLineupBtn").onclick = (e) => copyText(bible.heightSheets[0].prompt, e.target);
+
+// Height bars
+const sorted = [...bible.characters].sort((a, b) => b.height_cm - a.height_cm);
+const barsEl = document.getElementById("heightBars");
+sorted.forEach(c => {
+  const hPx = Math.max(18, Math.round((c.height_cm / 185) * 145));
+  barsEl.insertAdjacentHTML("beforeend", `
+    <div class="bar-col">
+      <div class="bar-cm">${c.height_cm}cm</div>
+      <div class="bar-fill" style="height:${hPx}px"></div>
+      <div class="bar-name">${c.name.split(" ")[0]}</div>
+    </div>
+  `);
+});
+
+// Render character cards
+const cardsEl = document.getElementById("charCards");
+function renderCards(group = "all") {
+  cardsEl.innerHTML = "";
+  const list = group === "all" ? sorted : sorted.filter(c => c.group === group);
+  list.forEach(c => {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `
+      <div class="card-head">
+        <h3>${c.name}</h3>
+        <div><span class="badge">${c.groupLabel}</span> <span class="badge">${c.height_cm} cm</span></div>
+      </div>
+      <img src="${c.sheet}" alt="${c.name}" class="sheet-img" data-lightbox="${c.sheet}" />
+      <div class="meta"><strong>Role:</strong> ${c.role} · ${c.visual}</div>
+      <div>
+        <button class="copy-tok">Copy Scene Token</button>
+        <button class="copy-full">Copy Full Turnaround Prompt</button>
+      </div>
+      <div class="prompt-box">${c.prompt_token}</div>
+    `;
+    card.querySelector(".copy-tok").onclick = (e) => copyText(c.prompt_token, e.target);
+    card.querySelector(".copy-full").onclick = (e) => copyText(c.turnaround_prompt, e.target);
+    cardsEl.appendChild(card);
+  });
+}
+renderCards("all");
+
+document.querySelectorAll("#groupFilters button").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll("#groupFilters button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderCards(btn.dataset.group);
+  };
+});
+
+// Theme switcher
+const savedTheme = localStorage.getItem("ort_char_theme") || "light";
+function applyTheme(t) {
+  document.documentElement.dataset.theme = t;
+  localStorage.setItem("ort_char_theme", t);
+  document.querySelectorAll("[data-theme-btn]").forEach(b => b.classList.toggle("active", b.dataset.themeBtn === t));
+}
+applyTheme(savedTheme);
+document.querySelectorAll("[data-theme-btn]").forEach(b => b.onclick = () => applyTheme(b.dataset.themeBtn));
+
+// Lightbox
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lightboxImg");
+document.addEventListener("click", (e) => {
+  const src = e.target.dataset && e.target.dataset.lightbox;
+  if (src) { lbImg.src = src; lb.classList.add("open"); }
+});
+lb.onclick = () => lb.classList.remove("open");
+</script>
+</body>
+</html>

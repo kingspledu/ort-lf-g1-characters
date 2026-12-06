@@ -1,0 +1,171 @@
+{
+  "project": "ORT x LF_G1 3-Book Series — Monochrome Editorial Ink & Wash Style",
+  "era": "Contemporary American suburban home, elementary school, and everyday life (2020s)",
+  "style_core": "Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).",
+  "style_turnaround": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet",
+  "style_scene": "Clean contemporary black-and-white editorial ink and soft cool-gray watercolor/marker wash illustration storyboard, crisp fine charcoal-black ink outlines, gentle pencil hatching, bright airy white background vignette, strictly monochrome grayscale ONLY (zero color)",
+  "heightSheets": [
+    {
+      "id": "cast_lineup_all_10",
+      "title": "Full 10-Cast Height Comparison Lineup (179cm -> 32cm)",
+      "path": "height_sheets/cast_lineup_all_10.png",
+      "lineup": [
+        "dad_daniel",
+        "ms_carter",
+        "mom_hannah",
+        "grandma_rose",
+        "noah",
+        "leo",
+        "maya",
+        "chloe",
+        "sam",
+        "pip"
+      ],
+      "prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration full-body height-comparison lineup chart in a wide horizontal 16:9 composition on a plain pure white (#FFFFFF) background with very faint horizontal light-gray measurement reference lines across the background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime). All characters stand side-by-side in a single straight horizontal row on the exact same flat floor line, facing directly forward, head to toe completely visible with shoes on the ground, strictly scaled to accurate relative heights from tallest on the left to shortest on the right. Strictly monochrome grayscale ONLY (zero color). Strictly NO text, NO numbers, NO letters, NO labels, NO watermark.\n\n10 characters standing side-by-side in strict descending height order from left to right:\n1 (179cm): Dad (Daniel), 38yo warm American father with short neatly trimmed hair, dark polo shirt, light trousers, casual sneakers.\n2 (167cm): Ms. Carter, 32yo kind female Grade 1 teacher with shoulder-length wavy hair, thin round glasses, knit cardigan over blouse, skirt, flats.\n3 (165cm): Mom (Hannah), 36yo warm American mother with hair in a relaxed low ponytail, rolled-sleeve button shirt over tee, jeans, canvas sneakers.\n4 (158cm): Grandma Rose, 66yo lively grandmother with short soft curls, cozy knit sweater over collared shirt, relaxed slacks, loafers.\n5 (129cm): Noah, 8yo cheerful Black American boy with short neat fade haircut, zip hoodie over tee, jeans, athletic sneakers.\n6 (124cm): Leo, 7yo curious American boy with tousled curly hair, striped collared polo shirt, jeans, canvas sneakers.\n7 (122cm): Maya, 7yo bright American girl with chin-length bob hair, horizontal striped tee under denim overalls, white sneakers.\n8 (120cm): Chloe, 7yo East Asian-American girl with two low pigtails, collared cotton dress, ankle socks, canvas sneakers.\n9 (108cm): Sam, 5yo energetic little boy with messy hair, raglan sleeve tee, soft jogger pants, velcro sneakers.\n10 (32cm): Pip, Small scruffy spotted terrier puppy with floppy dark-patched ears, wagging tail, simple dark collar."
+    }
+  ],
+  "heightsCm": {
+    "dad_daniel": 179,
+    "ms_carter": 167,
+    "mom_hannah": 165,
+    "grandma_rose": 158,
+    "noah": 129,
+    "leo": 124,
+    "maya": 122,
+    "chloe": 120,
+    "sam": 108,
+    "pip": 32
+  },
+  "characters": [
+    {
+      "id": "dad_daniel",
+      "name": "Dad (Daniel)",
+      "role": "Father",
+      "group": "family",
+      "groupLabel": "Family",
+      "height_cm": 179,
+      "summary": "38yo warm American father with short neatly trimmed hair, dark polo shirt, light trousers, casual sneakers",
+      "visual": "38-year-old warm American father, short neatly trimmed hair, friendly smile, medium build. Wearing a dark-gray collared polo shirt, light-gray chino pants, and clean lace-up casual sneakers.",
+      "prompt_token": "Daniel (38yo American father, short neat hair, warm smile, dark-gray polo shirt, light trousers)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Dad (Daniel), 38-year-old warm American father, short neatly trimmed hair, friendly smile, medium build. Wearing a dark-gray collared polo shirt, light-gray chino pants, and clean lace-up casual sneakers.",
+      "sheet": "sheets_individual/dad_daniel.png"
+    },
+    {
+      "id": "ms_carter",
+      "name": "Ms. Carter",
+      "role": "Grade 1 Teacher",
+      "group": "school",
+      "groupLabel": "School",
+      "height_cm": 167,
+      "summary": "32yo kind female Grade 1 teacher with shoulder-length wavy hair, thin round glasses, knit cardigan over blouse, skirt, flats",
+      "visual": "32-year-old kind American female elementary teacher, shoulder-length wavy hair, warm encouraging smile, thin round glasses. Wearing a soft textured knit cardigan over a crisp white blouse, knee-length pleated skirt, and flat shoes.",
+      "prompt_token": "Ms. Carter (32yo female teacher, wavy hair, thin round glasses, textured knit cardigan over blouse)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Ms. Carter, 32-year-old kind American female elementary teacher, shoulder-length wavy hair, warm encouraging smile, thin round glasses. Wearing a soft textured knit cardigan over a crisp white blouse, knee-length pleated skirt, and flat shoes.",
+      "sheet": "sheets_individual/ms_carter.png"
+    },
+    {
+      "id": "mom_hannah",
+      "name": "Mom (Hannah)",
+      "role": "Mother",
+      "group": "family",
+      "groupLabel": "Family",
+      "height_cm": 165,
+      "summary": "36yo warm American mother with hair in a relaxed low ponytail, rolled-sleeve button shirt over tee, jeans, canvas sneakers",
+      "visual": "36-year-old warm American mother, medium-long hair tied in a relaxed low ponytail, gentle eyes, cheerful smile. Wearing a soft collared button-up overshirt with rolled sleeves over a plain t-shirt, straight trousers, and clean canvas sneakers.",
+      "prompt_token": "Hannah (36yo American mother, low ponytail, rolled-sleeve button overshirt over tee, straight pants)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Mom (Hannah), 36-year-old warm American mother, medium-long hair tied in a relaxed low ponytail, gentle eyes, cheerful smile. Wearing a soft collared button-up overshirt with rolled sleeves over a plain t-shirt, straight trousers, and clean canvas sneakers.",
+      "sheet": "sheets_individual/mom_hannah.png"
+    },
+    {
+      "id": "grandma_rose",
+      "name": "Grandma Rose",
+      "role": "Grandmother",
+      "group": "family",
+      "groupLabel": "Family",
+      "height_cm": 158,
+      "summary": "66yo lively grandmother with short soft curls, cozy knit sweater over collared shirt, relaxed slacks, loafers",
+      "visual": "66-year-old lively warm American grandmother, short soft curly silver hair, twinkling eyes, warm laugh lines. Wearing a cozy patterned knit crewneck sweater over a collared shirt, comfortable slacks, and loafers.",
+      "prompt_token": "Grandma Rose (66yo lively grandmother, short soft curls, cozy knit sweater, relaxed slacks)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Grandma Rose, 66-year-old lively warm American grandmother, short soft curly silver hair, twinkling eyes, warm laugh lines. Wearing a cozy patterned knit crewneck sweater over a collared shirt, comfortable slacks, and loafers.",
+      "sheet": "sheets_individual/grandma_rose.png"
+    },
+    {
+      "id": "noah",
+      "name": "Noah",
+      "role": "Neighbor Friend",
+      "group": "friends",
+      "groupLabel": "Friends",
+      "height_cm": 129,
+      "summary": "8yo cheerful Black American boy with short neat fade haircut, zip hoodie over tee, jeans, athletic sneakers",
+      "visual": "8-year-old cheerful Black American boy, short neat fade haircut, bright expressive eyes, energetic wide smile. Wearing a dark-gray zip hoodie over a white t-shirt, denim jeans, and athletic sneakers.",
+      "prompt_token": "Noah (8yo Black American boy, short fade haircut, dark-gray zip hoodie, jeans, sneakers)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Noah, 8-year-old cheerful Black American boy, short neat fade haircut, bright expressive eyes, energetic wide smile. Wearing a dark-gray zip hoodie over a white t-shirt, denim jeans, and athletic sneakers.",
+      "sheet": "sheets_individual/noah.png"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "role": "Main Boy (Twin Brother)",
+      "group": "family",
+      "groupLabel": "Family",
+      "height_cm": 124,
+      "summary": "7yo curious American boy with tousled curly hair, striped collared polo shirt, jeans, canvas sneakers",
+      "visual": "7-year-old curious American boy, tousled curly hair, warm expressive eyes, playful grin. Wearing a classic wide-striped collared polo shirt, dark jeans, and lace-up canvas sneakers.",
+      "prompt_token": "Leo (7yo boy, tousled curly hair, wide-striped collared polo shirt, jeans, canvas sneakers)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Leo, 7-year-old curious American boy, tousled curly hair, warm expressive eyes, playful grin. Wearing a classic wide-striped collared polo shirt, dark jeans, and lace-up canvas sneakers.",
+      "sheet": "sheets_individual/leo.png"
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "role": "Main Girl (Twin Sister)",
+      "group": "family",
+      "groupLabel": "Family",
+      "height_cm": 122,
+      "summary": "7yo bright American girl with chin-length bob hair, horizontal striped tee under denim overalls, white sneakers",
+      "visual": "7-year-old bright American girl, neat chin-length bob haircut with soft bangs, warm expressive eyes, cheerful smile. Wearing a horizontal-striped cotton t-shirt under classic denim overalls, and clean canvas sneakers.",
+      "prompt_token": "Maya (7yo girl, chin-length bob hair with bangs, striped tee under denim overalls, sneakers)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Maya, 7-year-old bright American girl, neat chin-length bob haircut with soft bangs, warm expressive eyes, cheerful smile. Wearing a horizontal-striped cotton t-shirt under classic denim overalls, and clean canvas sneakers.",
+      "sheet": "sheets_individual/maya.png"
+    },
+    {
+      "id": "chloe",
+      "name": "Chloe",
+      "role": "Best Friend",
+      "group": "friends",
+      "groupLabel": "Friends",
+      "height_cm": 120,
+      "summary": "7yo East Asian-American girl with two low pigtails, collared cotton dress, ankle socks, canvas sneakers",
+      "visual": "7-year-old cheerful East Asian-American girl, straight dark hair tied in two neat low pigtails, bright friendly smile. Wearing a light-gray collared cotton day dress, white ankle socks, and dark canvas sneakers.",
+      "prompt_token": "Chloe (7yo East Asian-American girl, two low pigtails, light collared cotton dress, sneakers)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Chloe, 7-year-old cheerful East Asian-American girl, straight dark hair tied in two neat low pigtails, bright friendly smile. Wearing a light-gray collared cotton day dress, white ankle socks, and dark canvas sneakers.",
+      "sheet": "sheets_individual/chloe.png"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "role": "Younger Brother",
+      "group": "family",
+      "groupLabel": "Family",
+      "height_cm": 108,
+      "summary": "5yo energetic little boy with messy hair, raglan sleeve tee, soft jogger pants, velcro sneakers",
+      "visual": "5-year-old energetic American little boy, messy tousled hair, big curious eyes, playful grin. Wearing a two-tone raglan t-shirt, soft jogger pants, and velcro sneakers.",
+      "prompt_token": "Sam (5yo little boy, messy hair, two-tone raglan tee, jogger pants, velcro sneakers)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Sam, 5-year-old energetic American little boy, messy tousled hair, big curious eyes, playful grin. Wearing a two-tone raglan t-shirt, soft jogger pants, and velcro sneakers.",
+      "sheet": "sheets_individual/sam.png"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "role": "Family Puppy",
+      "group": "family",
+      "groupLabel": "Family",
+      "height_cm": 32,
+      "summary": "Small scruffy spotted terrier puppy with floppy dark-patched ears, wagging tail, simple dark collar",
+      "visual": "Small cheerful scruffy white-and-gray spotted terrier puppy (32cm tall at shoulder), floppy patched ears, bright dark eyes, wagging tail, wearing a simple dark collar with a small round tag.",
+      "prompt_token": "Pip (small scruffy spotted terrier puppy with floppy ears and collar)",
+      "turnaround_prompt": "Clean contemporary black-and-white editorial ink and soft cool-gray wash illustration character turnaround reference sheet in a clean horizontal 16:9 editorial layout on a plain solid pure white (#FFFFFF) studio background. Clean contemporary black-and-white editorial ink and pencil illustration. Crisp fine dark-charcoal ink outlines, delicate light pencil cross-hatching, and soft cool-gray watercolor/marker wash shading. Warm expressive semi-realistic modern storybook character proportions, subtle cheek hatching, natural hair strands with soft highlights, and crisp casual clothing folds. Strictly monochrome grayscale ONLY (zero color, no full-color, no 3D render, no anime).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\n- Far right: 1 full-body back-view standing pose head-to-toe with feet and shoes completely visible and uncropped.\nSTRICT CONSISTENCY & CLEANLINESS: Identical face, hairstyle, body proportions, outfit, and footwear across all views. Completely plain pure white background. STRICTLY NO color, NO text, NO labels, NO titles, NO letters, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Pip, Small cheerful scruffy white-and-gray spotted terrier puppy (32cm tall at shoulder), floppy patched ears, bright dark eyes, wagging tail, wearing a simple dark collar with a small round tag.",
+      "sheet": "sheets_individual/pip.png"
+    }
+  ]
+}
