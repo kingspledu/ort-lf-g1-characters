@@ -36,6 +36,14 @@
   .meta-links { display: flex; gap: 10px; flex-wrap: wrap; font-size: 0.82rem; }
   .meta-links a { color: var(--accent); text-decoration: none; font-weight: 600; background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; }
   .meta-links a:hover { text-decoration: underline; }
+  .protocol-box { background: var(--card); border: 1px solid var(--border); border-left: 4px solid #c93b2b; border-radius: 12px; padding: 15px 18px; margin-bottom: 20px; box-shadow: var(--shadow); }
+  [data-theme="dark"] .protocol-box { border-left-color: #f85149; }
+  .protocol-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .protocol-title { font-weight: 800; font-size: 0.94rem; color: #b42318; display: flex; align-items: center; gap: 6px; }
+  [data-theme="dark"] .protocol-title { color: #ff7b72; }
+  .protocol-rule { font-size: 0.85rem; margin: 0 0 10px; color: var(--text); }
+  .protocol-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .protocol-steps li { background: var(--pill); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 0.79rem; color: var(--muted); }
   .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; align-items: center; }
   .filter-label { font-size: 0.84rem; color: var(--muted); font-weight: 600; margin-right: 4px; }
   .view-panel { display: none; }
@@ -103,6 +111,15 @@
       <a href="https://kingspledu.github.io/reading-illustration-pipeline-meta/" target="_blank" rel="noopener">삽화 파이프라인 메타 ↗</a>
       <button class="btn-sm" id="copyStyleLockBtn">실사 스타일 고정 토큰 복사</button>
     </div>
+  </section>
+
+  <section class="protocol-box" id="protocolBox">
+    <div class="protocol-head">
+      <div class="protocol-title">⚠️ 운영 원칙 · 미등록 소스 선(先) 추가 필수 지시문 (On-Demand Living Bible Protocol)</div>
+      <button class="btn-sm" id="copyProtocolBtn">AI 에이전트용 지시문 복사</button>
+    </div>
+    <p class="protocol-rule" id="protocolRuleKo"></p>
+    <ul class="protocol-steps" id="protocolSteps"></ul>
   </section>
 
   <!-- TAB 1: Individual Photorealistic Character Sheets -->
@@ -195,6 +212,21 @@
   document.getElementById('copyStyleLockBtn').addEventListener('click', () => {
     copyText(B.style_core, '실사 스타일 고정 토큰');
   });
+
+  // Living Bible Expansion Protocol
+  if (B.expansion_protocol) {
+    document.getElementById('protocolRuleKo').textContent = B.expansion_protocol.rule_ko;
+    const stepsUl = document.getElementById('protocolSteps');
+    B.expansion_protocol.steps.forEach(st => {
+      const li = document.createElement('li');
+      li.textContent = st;
+      stepsUl.appendChild(li);
+    });
+    document.getElementById('copyProtocolBtn').addEventListener('click', () => {
+      const fullPrompt = B.expansion_protocol.rule_ko + '\n\n' + B.expansion_protocol.rule_en;
+      copyText(fullPrompt, 'AI 에이전트용 필수 지시문');
+    });
+  }
 
   // Render Character Cards
   const charCardsEl = document.getElementById('charCards');

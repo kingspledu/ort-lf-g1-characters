@@ -4,6 +4,17 @@
     "character_consistency_meta": "https://kingspledu.github.io/character-consistency-meta/",
     "illustration_pipeline_meta": "https://kingspledu.github.io/reading-illustration-pipeline-meta/"
   },
+  "expansion_protocol": {
+    "mode": "Incremental Living Bible (Core 10 Cast + On-Demand Expansion per Volume/Book)",
+    "rule_ko": "필수 제작 지시문: 새 권(Vol. 1~8) 또는 새 에피소드 삽화 제작 시, 본 일관성 페이지(characters.json)에 소스가 없는 신규 캐릭터나 배경이 등장하면 삽화를 바로 생성하지 말고 반드시 먼저 이 페이지에 실사 시트(인물: 16:9 중성 회색 스튜디오 4뷰 턴어라운드 / 배경: 2×2 4뷰 + 우측 14% 워터마크 여백 절단)와 영문 고정 토큰을 추가·검수·배포한 뒤 본편 삽화를 생성할 것.",
+    "rule_en": "MANDATORY LIVING BIBLE RULE: Before generating any scene illustration for a new book or episode, check this Consistency Page (characters.json). If any required character or recurring location is missing from this page, DO NOT improvise or generate the scene yet. You MUST first generate its photorealistic 35mm Kodak reference sheet (16:9 neutral gray studio 4-view turnaround for characters; 2x2 4-view with right 14% pure-white watermark margin cropped for backgrounds), visually verify it, register its height_cm & prompt_token in characters.json, and push the updated page to GitHub Pages before generating story illustrations.",
+    "steps": [
+      "1. 스캔 & 대조: 새 책/에피소드의 등장인물·배경을 추출해 본 페이지(characters.json) 등록 여부를 확인한다.",
+      "2. 선(先) 시트 생성: 미등록 소스가 있으면 실사 고정(35mm Kodak) 메타 규격으로 단독 턴어라운드 또는 2×2 배경 시트를 먼저 생성·시각 검수한다.",
+      "3. 바이블 & 웹 업데이트: characters.json에 영문 고정 토큰·신장(cm)·시트 경로를 등록하고 GitHub Pages(ort-lf-g1-characters)에 즉시 커밋·푸시한다.",
+      "4. 본편 삽화 생성: 이 페이지에 확정된 영문 토큰을 주입해 2×2 삽화를 생성한다."
+    ]
+  },
   "era": "Contemporary American suburban home, elementary school, and everyday life (2020s)",
   "style_core": "Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).",
   "heightSheets": [
