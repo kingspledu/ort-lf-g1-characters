@@ -3,189 +3,291 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ORT × LF_G1 — Character Consistency Sheet</title>
+<title>Early Reading Foundation — Photorealistic Character & Background Consistency Page</title>
 <style>
   :root {
-    --bg: #f8f9fa; --card: #ffffff; --text: #1f2328; --muted: #59636e;
-    --border: #d0d7de; --accent: #1b365d; --pill: #eef2f6; --bar: #2f3b4c;
+    --bg: #f6f7f9; --card: #ffffff; --text: #1c2128; --muted: #57606a;
+    --border: #d0d7de; --accent: #1b365d; --accent-soft: #e8eff8;
+    --pill: #eef2f6; --bar: #2b4c7e; --shadow: 0 2px 10px rgba(0,0,0,0.05);
   }
   [data-theme="sepia"] {
     --bg: #f4efe6; --card: #fbf8f1; --text: #2c241b; --muted: #6e5f4f;
-    --border: #d9cebc; --accent: #6c4a24; --pill: #ece4d5; --bar: #5c4328;
+    --border: #d9cebc; --accent: #6c4a24; --accent-soft: #efe5d5;
+    --pill: #ece4d5; --bar: #7c562c; --shadow: 0 2px 10px rgba(60,40,15,0.06);
   }
   [data-theme="dark"] {
-    --bg: #0f1419; --card: #171e26; --text: #e6edf3; --muted: #8b949e;
-    --border: #2b3440; --accent: #6cb4ff; --pill: #212a34; --bar: #58a6ff;
+    --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #8b949e;
+    --border: #30363d; --accent: #58a6ff; --accent-soft: #1b2a3d;
+    --pill: #21262d; --bar: #58a6ff; --shadow: 0 2px 12px rgba(0,0,0,0.35);
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
-  header { position: sticky; top: 0; z-index: 20; background: var(--card); border-bottom: 1px solid var(--border); padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-  header h1 { margin: 0; font-size: 1.15rem; }
-  header .sub { font-size: 0.85rem; color: var(--muted); }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+  header { position: sticky; top: 0; z-index: 30; background: var(--card); border-bottom: 1px solid var(--border); padding: 14px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; box-shadow: var(--shadow); }
+  .brand h1 { margin: 0; font-size: 1.15rem; letter-spacing: -0.01em; }
+  .brand .sub { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
   .controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-  button { cursor: pointer; border: 1px solid var(--border); background: var(--pill); color: var(--text); border-radius: 8px; padding: 6px 12px; font-size: 0.85rem; font-weight: 600; }
+  .tab-bar { display: flex; gap: 6px; flex-wrap: wrap; }
+  button { cursor: pointer; border: 1px solid var(--border); background: var(--pill); color: var(--text); border-radius: 8px; padding: 6px 12px; font-size: 0.83rem; font-weight: 600; transition: all .15s; }
+  button:hover { border-color: var(--accent); }
   button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-  main { max-width: 1280px; margin: 0 auto; padding: 24px 18px 64px; }
-  .section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 24px; }
-  .section h2 { margin: 0 0 10px; font-size: 1.15rem; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
-  .style-grid { display: grid; grid-template-columns: 320px 1fr; gap: 18px; align-items: start; }
-  @media (max-width: 780px) { .style-grid { grid-template-columns: 1fr; } }
-  .sheet-img { width: 100%; border-radius: 10px; border: 1px solid var(--border); background: #fff; cursor: zoom-in; display: block; }
-  .prompt-box { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.8rem; background: var(--pill); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; white-space: pre-wrap; max-height: 150px; overflow-y: auto; margin-top: 8px; }
-  .bars { display: flex; align-items: flex-end; gap: 10px; height: 190px; padding: 16px 10px 8px; overflow-x: auto; border-top: 1px dashed var(--border); margin-top: 14px; }
-  .bar-col { flex: 1; min-width: 72px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
-  .bar-fill { width: 34px; background: var(--bar); border-radius: 6px 6px 0 0; transition: opacity .2s; }
-  .bar-cm { font-size: 0.75rem; font-weight: 700; }
-  .bar-name { font-size: 0.75rem; color: var(--muted); text-align: center; }
-  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 18px; }
-  @media (max-width: 520px) { .cards { grid-template-columns: 1fr; } }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
-  .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .btn-sm { padding: 4px 10px; font-size: 0.78rem; }
+  main { max-width: 1320px; margin: 0 auto; padding: 22px 18px 72px; }
+  .meta-banner { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 12px; padding: 16px 18px; margin-bottom: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; box-shadow: var(--shadow); }
+  .meta-links { display: flex; gap: 10px; flex-wrap: wrap; font-size: 0.82rem; }
+  .meta-links a { color: var(--accent); text-decoration: none; font-weight: 600; background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; }
+  .meta-links a:hover { text-decoration: underline; }
+  .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; align-items: center; }
+  .filter-label { font-size: 0.84rem; color: var(--muted); font-weight: 600; margin-right: 4px; }
+  .view-panel { display: none; }
+  .view-panel.active { display: block; }
+  .section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 22px; box-shadow: var(--shadow); }
+  .section h2 { margin: 0 0 12px; font-size: 1.1rem; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); gap: 20px; }
+  @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; box-shadow: var(--shadow); }
+  .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex-wrap: wrap; }
   .card-head h3 { margin: 0; font-size: 1.05rem; }
-  .badge { background: var(--pill); border: 1px solid var(--border); border-radius: 999px; padding: 2px 9px; font-size: 0.76rem; font-weight: 600; color: var(--muted); }
-  .meta { font-size: 0.88rem; color: var(--muted); }
-  .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: none; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
+  .card-sub { font-size: 0.82rem; color: var(--muted); }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .badge { background: var(--pill); border: 1px solid var(--border); border-radius: 999px; padding: 2px 9px; font-size: 0.74rem; font-weight: 600; color: var(--muted); }
+  .badge.accent { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+  .sheet-img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; border: 1px solid var(--border); background: #c8c8c8; cursor: zoom-in; display: block; }
+  .sheet-img.bg-img { aspect-ratio: auto; background: #fff; }
+  .summary { font-size: 0.86rem; color: var(--text); }
+  .evidence { font-size: 0.8rem; color: var(--muted); }
+  .prompt-box { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.77rem; background: var(--pill); border: 1px solid var(--border); border-radius: 8px; padding: 9px 11px; white-space: pre-wrap; word-break: break-word; max-height: 110px; overflow-y: auto; }
+  .card-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
+  .bars { display: flex; align-items: flex-end; gap: 10px; height: 210px; padding: 20px 10px 8px; overflow-x: auto; border-top: 1px dashed var(--border); margin-top: 16px; }
+  .bar-col { flex: 1; min-width: 78px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .bar-fill { width: 38px; background: var(--bar); border-radius: 6px 6px 0 0; }
+  .bar-cm { font-size: 0.76rem; font-weight: 700; }
+  .bar-name { font-size: 0.75rem; color: var(--muted); text-align: center; line-height: 1.25; }
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.88); display: none; flex-direction: column; align-items: center; justify-content: center; z-index: 100; padding: 20px; gap: 12px; }
   .modal.open { display: flex; }
-  .modal img { max-width: 95vw; max-height: 92vh; border-radius: 10px; background: #fff; }
+  .modal img { max-width: 96vw; max-height: 86vh; border-radius: 10px; background: #111; }
+  .modal-cap { color: #f0f3f6; font-size: 0.92rem; font-weight: 600; text-align: center; }
+  .toast { position: fixed; bottom: 22px; right: 22px; background: var(--accent); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 0.85rem; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 200; }
+  .toast.show { opacity: 1; }
 </style>
 </head>
 <body>
 <header>
-  <div>
-    <h1>ORT × LF_G1 — Character Consistency Sheet</h1>
-    <div class="sub">Monochrome Editorial Ink &amp; Soft Cool-Gray Wash · 10-Cast Bible · Publishable US CCLS Series</div>
+  <div class="brand">
+    <h1>Early Reading Foundation — 실사 캐릭터·배경 일관성 페이지</h1>
+    <div class="sub">Photorealistic 35mm Kodak Film Photography (실사 고정) · 10-Cast Turnaround · Height Lineup · 5 Core Backgrounds</div>
   </div>
   <div class="controls">
-    <button data-theme-btn="light" class="active">Paper</button>
-    <button data-theme-btn="sepia">Sepia</button>
-    <button data-theme-btn="dark">Dark</button>
+    <div class="tab-bar">
+      <button data-tab="chars" class="active" id="tabBtnChars">인물별 시트 (10)</button>
+      <button data-tab="heights" id="tabBtnHeights">키 비교 시트 (1)</button>
+      <button data-tab="bgs" id="tabBtnBgs">배경 4뷰 시트 (5)</button>
+    </div>
+    <div class="tab-bar">
+      <button data-theme-btn="light" class="active">페이퍼</button>
+      <button data-theme-btn="sepia">세피아</button>
+      <button data-theme-btn="dark">다크</button>
+    </div>
   </div>
 </header>
+
 <main>
-  <section class="section">
-    <h2>
-      <span>01. Locked Illustration Style Reference</span>
-      <button id="copyStyleBtn">Copy Style Lock Token</button>
-    </h2>
-    <div class="style-grid">
-      <img src="style_reference.jpg" alt="Style Reference" class="sheet-img" data-lightbox="style_reference.jpg" />
-      <div>
-        <div class="meta"><strong>Style Rule:</strong> Clean contemporary black-and-white editorial ink &amp; pencil illustration with soft cool-gray wash shading on pure white (#FFFFFF) background. Zero color, zero 3D render, zero anime, zero text/watermark.</div>
-        <div class="prompt-box" id="styleTokenBox"></div>
+  <section class="meta-banner">
+    <div>
+      <div style="font-weight:700; font-size:0.95rem;">3중 일관성 (캐릭터 · 키 · 배경) + 실사 고정 메타 기준 준수</div>
+      <div style="font-size:0.82rem; color:var(--muted); margin-top:2px;">
+        인물당 16:9 단독 4뷰 턴어라운드(중성 회색 스튜디오) · 10인 통합 실사 키 라인업(179cm→32cm) · 2×2 배경 4뷰(우측 14% 워터마크 여백 절단)
       </div>
+    </div>
+    <div class="meta-links">
+      <a href="https://kingspledu.github.io/character-consistency-meta/" target="_blank" rel="noopener">캐릭터 일관성 메타 ↗</a>
+      <a href="https://kingspledu.github.io/reading-illustration-pipeline-meta/" target="_blank" rel="noopener">삽화 파이프라인 메타 ↗</a>
+      <button class="btn-sm" id="copyStyleLockBtn">실사 스타일 고정 토큰 복사</button>
     </div>
   </section>
 
-  <section class="section">
-    <h2>
-      <span>02. Full 10-Cast Height Comparison Lineup (179cm → 32cm)</span>
-      <button id="copyLineupBtn">Copy Lineup Prompt</button>
-    </h2>
-    <img src="height_sheets/cast_lineup_all_10.png" alt="10-Cast Height Lineup" class="sheet-img" data-lightbox="height_sheets/cast_lineup_all_10.png" />
-    <div class="bars" id="heightBars"></div>
-    <div class="prompt-box" id="lineupPromptBox"></div>
+  <!-- TAB 1: Individual Photorealistic Character Sheets -->
+  <section id="panel-chars" class="view-panel active">
+    <div class="filter-bar" id="groupFilterBar">
+      <span class="filter-label">소속 필터:</span>
+      <button data-group="all" class="active">전체 (10)</button>
+      <button data-group="family">가족 (7)</button>
+      <button data-group="friends">친구 (2)</button>
+      <button data-group="school">학교 (1)</button>
+    </div>
+    <div class="cards" id="charCards"></div>
   </section>
 
-  <section class="section">
-    <h2>
-      <span>03. Individual 16:9 Character Turnaround Sheets (10 Cast)</span>
-      <div class="controls" id="groupFilters">
-        <button data-group="all" class="active">All (10)</button>
-        <button data-group="family">Family (7)</button>
-        <button data-group="friends">Friends (2)</button>
-        <button data-group="school">School (1)</button>
-      </div>
-    </h2>
-    <div class="cards" id="charCards"></div>
+  <!-- TAB 2: Height Comparison Lineup + cm Bar Chart -->
+  <section id="panel-heights" class="view-panel">
+    <div class="section">
+      <h2>
+        <span id="lineupTitle">통합 10인 실사 키 비교 라인업 (179cm → 32cm)</span>
+        <button id="copyLineupBtn">키 비교 라인업 프롬프트 복사</button>
+      </h2>
+      <img id="lineupImg" class="sheet-img" alt="10-Cast Photorealistic Height Lineup" />
+      <div class="bars" id="heightBars"></div>
+      <div class="prompt-box" id="lineupPromptBox" style="margin-top:14px;"></div>
+    </div>
+  </section>
+
+  <!-- TAB 3: Core Background 4-View Sheets (Triple Consistency) -->
+  <section id="panel-bgs" class="view-panel">
+    <div class="cards" id="bgCards"></div>
   </section>
 </main>
 
-<div class="modal" id="lightbox"><img id="lightboxImg" src="" alt="Preview" /></div>
+<div class="modal" id="lightbox">
+  <img id="lightboxImg" src="" alt="Preview" />
+  <div class="modal-cap" id="lightboxCap"></div>
+</div>
+<div class="toast" id="toast">복사되었습니다!</div>
 
 <script src="characters_data.js"></script>
 <script>
-const bible = window.CHARACTER_BIBLE;
-document.getElementById("styleTokenBox").textContent = bible.style_core;
-document.getElementById("lineupPromptBox").textContent = bible.heightSheets[0].prompt;
+(function() {
+  const B = window.CHARACTER_BIBLE;
+  const toastEl = document.getElementById('toast');
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    setTimeout(() => toastEl.classList.remove('show'), 1800);
+  }
+  function copyText(txt, label) {
+    navigator.clipboard.writeText(txt).then(() => showToast(label + ' 복사 완료!'));
+  }
 
-function copyText(txt, btn) {
-  navigator.clipboard.writeText(txt).then(() => {
-    const old = btn.textContent;
-    btn.textContent = "Copied!";
-    setTimeout(() => btn.textContent = old, 1400);
+  // Theme switcher synced with localStorage
+  const savedTheme = localStorage.getItem('ort_cc_theme') || 'light';
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t === 'light' ? '' : t);
+    localStorage.setItem('ort_cc_theme', t);
+    document.querySelectorAll('[data-theme-btn]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.themeBtn === t);
+    });
+  }
+  applyTheme(savedTheme);
+  document.querySelectorAll('[data-theme-btn]').forEach(btn => {
+    btn.addEventListener('click', () => applyTheme(btn.dataset.themeBtn));
   });
-}
-document.getElementById("copyStyleBtn").onclick = (e) => copyText(bible.style_core, e.target);
-document.getElementById("copyLineupBtn").onclick = (e) => copyText(bible.heightSheets[0].prompt, e.target);
 
-// Height bars
-const sorted = [...bible.characters].sort((a, b) => b.height_cm - a.height_cm);
-const barsEl = document.getElementById("heightBars");
-sorted.forEach(c => {
-  const hPx = Math.max(18, Math.round((c.height_cm / 185) * 145));
-  barsEl.insertAdjacentHTML("beforeend", `
-    <div class="bar-col">
+  // View tabs
+  document.querySelectorAll('[data-tab]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.view-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + target));
+    });
+  });
+
+  // Lightbox
+  const modal = document.getElementById('lightbox');
+  const modalImg = document.getElementById('lightboxImg');
+  const modalCap = document.getElementById('lightboxCap');
+  function openLightbox(src, cap) {
+    modalImg.src = src;
+    modalCap.textContent = cap;
+    modal.classList.add('open');
+  }
+  modal.addEventListener('click', () => modal.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') modal.classList.remove('open'); });
+
+  // Style lock copy
+  document.getElementById('copyStyleLockBtn').addEventListener('click', () => {
+    copyText(B.style_core, '실사 스타일 고정 토큰');
+  });
+
+  // Render Character Cards
+  const charCardsEl = document.getElementById('charCards');
+  function renderChars(groupFilter) {
+    charCardsEl.innerHTML = '';
+    const list = groupFilter === 'all' ? B.characters : B.characters.filter(c => c.group === groupFilter);
+    list.forEach((c, idx) => {
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="card-head">
+          <div>
+            <h3>${c.name} <span style="font-weight:500;color:var(--muted);font-size:0.9rem;">(${c.name_ko})</span></h3>
+            <div class="card-sub">${c.role} · ORT 매핑: ${c.ort_map}</div>
+          </div>
+          <div class="badges">
+            <span class="badge accent">${c.height_cm}cm</span>
+            <span class="badge">${c.groupLabel}</span>
+          </div>
+        </div>
+        <img src="${c.sheet}" alt="${c.name} Turnaround Sheet" class="sheet-img" loading="lazy" />
+        <div class="summary">${c.summary_ko}</div>
+        <div class="evidence">근거: ${c.evidence}</div>
+        <div class="prompt-box">${c.prompt_token}</div>
+        <div class="card-actions">
+          <button class="btn-sm copy-token">영문 일관성 토큰 복사</button>
+          <button class="btn-sm copy-sheet">턴어라운드 프롬프트 복사</button>
+        </div>
+      `;
+      card.querySelector('img').addEventListener('click', () => openLightbox(c.sheet, `${c.name} (${c.name_ko}) · ${c.height_cm}cm — 16:9 실사 턴어라운드 시트`));
+      card.querySelector('.copy-token').addEventListener('click', () => copyText(c.prompt_token, `${c.name} 영문 토큰`));
+      card.querySelector('.copy-sheet').addEventListener('click', () => copyText(c.turnaround_prompt, `${c.name} 시트 프롬프트`));
+      charCardsEl.appendChild(card);
+    });
+  }
+  renderChars('all');
+
+  document.querySelectorAll('[data-group]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-group]').forEach(b => b.classList.toggle('active', b === btn));
+      renderChars(btn.dataset.group);
+    });
+  });
+
+  // Render Height Comparison Tab
+  const hs = B.heightSheets[0];
+  document.getElementById('lineupTitle').textContent = hs.title;
+  const lineupImg = document.getElementById('lineupImg');
+  lineupImg.src = hs.path;
+  lineupImg.addEventListener('click', () => openLightbox(hs.path, hs.title));
+  document.getElementById('lineupPromptBox').textContent = hs.prompt;
+  document.getElementById('copyLineupBtn').addEventListener('click', () => copyText(hs.prompt, '키 비교 라인업 프롬프트'));
+
+  const barsEl = document.getElementById('heightBars');
+  const maxCm = Math.max(...B.characters.map(c => c.height_cm));
+  B.characters.forEach(c => {
+    const col = document.createElement('div');
+    col.className = 'bar-col';
+    const hPx = Math.max(18, Math.round((c.height_cm / maxCm) * 145));
+    col.innerHTML = `
       <div class="bar-cm">${c.height_cm}cm</div>
       <div class="bar-fill" style="height:${hPx}px"></div>
-      <div class="bar-name">${c.name.split(" ")[0]}</div>
-    </div>
-  `);
-});
+      <div class="bar-name">${c.name}<br/>(${c.name_ko})</div>
+    `;
+    barsEl.appendChild(col);
+  });
 
-// Render character cards
-const cardsEl = document.getElementById("charCards");
-function renderCards(group = "all") {
-  cardsEl.innerHTML = "";
-  const list = group === "all" ? sorted : sorted.filter(c => c.group === group);
-  list.forEach(c => {
-    const card = document.createElement("div");
-    card.className = "card";
+  // Render Background 4-View Cards
+  const bgCardsEl = document.getElementById('bgCards');
+  B.backgrounds.forEach(bg => {
+    const card = document.createElement('article');
+    card.className = 'card';
     card.innerHTML = `
       <div class="card-head">
-        <h3>${c.name}</h3>
-        <div><span class="badge">${c.groupLabel}</span> <span class="badge">${c.height_cm} cm</span></div>
+        <div>
+          <h3>${bg.name} <span style="font-weight:500;color:var(--muted);font-size:0.9rem;">(${bg.name_ko})</span></h3>
+          <div class="card-sub">2×2 4-View Reference · 우측 14% 워터마크 여백 자동 절단 완료</div>
+        </div>
+        <div class="badges"><span class="badge accent">3중 일관성 배경</span></div>
       </div>
-      <img src="${c.sheet}" alt="${c.name}" class="sheet-img" data-lightbox="${c.sheet}" />
-      <div class="meta"><strong>Role:</strong> ${c.role} · ${c.visual}</div>
-      <div>
-        <button class="copy-tok">Copy Scene Token</button>
-        <button class="copy-full">Copy Full Turnaround Prompt</button>
+      <img src="${bg.sheet}" alt="${bg.name} 4-View" class="sheet-img bg-img" loading="lazy" />
+      <div class="prompt-box">${bg.location_token}</div>
+      <div class="card-actions">
+        <button class="btn-sm copy-loc">배경 고정 토큰 복사</button>
+        <button class="btn-sm copy-4v">2×2 시트 프롬프트 복사</button>
       </div>
-      <div class="prompt-box">${c.prompt_token}</div>
     `;
-    card.querySelector(".copy-tok").onclick = (e) => copyText(c.prompt_token, e.target);
-    card.querySelector(".copy-full").onclick = (e) => copyText(c.turnaround_prompt, e.target);
-    cardsEl.appendChild(card);
+    card.querySelector('img').addEventListener('click', () => openLightbox(bg.sheet, `${bg.name} (${bg.name_ko}) — 2×2 실사 배경 4뷰 시트`));
+    card.querySelector('.copy-loc').addEventListener('click', () => copyText(bg.location_token, `${bg.name} 배경 토큰`));
+    card.querySelector('.copy-4v').addEventListener('click', () => copyText(bg.prompt_4view, `${bg.name} 2×2 프롬프트`));
+    bgCardsEl.appendChild(card);
   });
-}
-renderCards("all");
-
-document.querySelectorAll("#groupFilters button").forEach(btn => {
-  btn.onclick = () => {
-    document.querySelectorAll("#groupFilters button").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    renderCards(btn.dataset.group);
-  };
-});
-
-// Theme switcher
-const savedTheme = localStorage.getItem("ort_char_theme") || "light";
-function applyTheme(t) {
-  document.documentElement.dataset.theme = t;
-  localStorage.setItem("ort_char_theme", t);
-  document.querySelectorAll("[data-theme-btn]").forEach(b => b.classList.toggle("active", b.dataset.themeBtn === t));
-}
-applyTheme(savedTheme);
-document.querySelectorAll("[data-theme-btn]").forEach(b => b.onclick = () => applyTheme(b.dataset.themeBtn));
-
-// Lightbox
-const lb = document.getElementById("lightbox");
-const lbImg = document.getElementById("lightboxImg");
-document.addEventListener("click", (e) => {
-  const src = e.target.dataset && e.target.dataset.lightbox;
-  if (src) { lbImg.src = src; lb.classList.add("open"); }
-});
-lb.onclick = () => lb.classList.remove("open");
+})();
 </script>
 </body>
 </html>
